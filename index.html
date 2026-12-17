@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conecta con docentes y tutores que ofrecen clases particulares a precios accesibles.">
+  <meta name="theme-color" content="#f7f7f2">
+  <title>AulaCerca — Aprender está más cerca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="AulaCerca, inicio"><span class="brand-mark">a.</span><span>Aula<span class="brand-light">Cerca</span></span></a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="#explorar">Encontrar docente</a><a href="#como-funciona">Cómo funciona</a><a href="#docentes">Para docentes</a>
+    </nav>
+    <a class="header-cta" href="#docentes">Ofrecer mis clases <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> EDUCACIÓN AL ALCANCE DE TODOS</div>
+        <h1>Aprender está<br>más <span>cerca.</span></h1>
+        <p class="hero-text">Encuentra docentes increíbles, clases a tu ritmo y precios que se ajustan a ti. Tu próxima oportunidad empieza aquí.</p>
+        <div class="hero-actions"><a class="btn btn-dark" href="#explorar">Encontrar mi docente <span>→</span></a><a class="text-link" href="#como-funciona">Conoce cómo funciona <span>↗</span></a></div>
+        <div class="social-proof"><div class="avatar-stack"><span>👩🏽‍🏫</span><span>👨🏻‍💻</span><span>👩🏼‍🎓</span><span>👨🏽‍🏫</span></div><div><strong>Aprendizaje para todos</strong><small>Conecta, aprende y crece.</small></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="hero-card card-note"><span class="note-icon">✦</span><strong>Tu talento<br>merece crecer.</strong><small>Un paso a la vez.</small></div>
+        <div class="hero-card card-person"><div class="person-emoji">👩🏽‍🏫</div><div><strong>Docentes reales</strong><small>Listos para ayudarte</small></div><span class="online-dot"></span></div>
+        <div class="hero-card card-price"><span>Desde</span><strong>$5<small>/hora</small></strong><small>Clases accesibles</small></div>
+        <div class="hero-blob"><div class="blob-inner">✎</div></div>
+        <div class="floating-star star-a">✳</div><div class="floating-star star-b">✦</div>
+      </div>
+    </section>
+
+    <section class="search-panel" id="explorar">
+      <div class="search-heading"><div><span class="section-kicker">EMPIEZA POR AQUÍ</span><h2>¿Qué quieres aprender?</h2></div><span class="result-count" id="resultCount">6 docentes disponibles</span></div>
+      <div class="filters">
+        <label class="search-field"><span>⌕</span><input id="searchInput" type="search" placeholder="Materia, docente o palabra clave..." aria-label="Buscar materia o docente"></label>
+        <label class="select-field"><span>Materia</span><select id="subjectFilter"><option value="">Todas las materias</option><option>Matemáticas</option><option>Inglés</option><option>Física</option><option>Química</option><option>Programación</option><option>Lengua y literatura</option></select></label>
+        <label class="select-field"><span>Modalidad</span><select id="modeFilter"><option value="">Todas</option><option value="Online">En línea</option><option value="Presencial">Presencial</option></select></label>
+        <button class="filter-button" id="clearFilters" type="button">Limpiar</button>
+      </div>
+    </section>
+
+    <section class="teachers-section" id="docentes">
+      <div class="section-heading"><div><span class="section-kicker">PERSONAS QUE INSPIRAN</span><h2>Docentes destacados<span class="heading-period">.</span></h2><p>Encuentra a la persona ideal para alcanzar tus metas.</p></div><span class="sort-label">Perfiles de ejemplo · Demo</span></div>
+      <div class="teacher-grid" id="teacherGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><div>⌕</div><h3>No encontramos resultados</h3><p>Prueba con otra materia o elimina algunos filtros.</p><button class="btn btn-dark" id="emptyClear">Ver todos los docentes</button></div>
+    </section>
+
+    <section class="how-section" id="como-funciona">
+      <div class="how-intro"><span class="section-kicker">SENCILLO DESDE EL PRIMER DÍA</span><h2>Tu camino al<br><span>aprendizaje</span> empieza aquí.</h2><p>Sin complicaciones. Conecta directamente con docentes que quieren compartir lo que saben.</p></div>
+      <div class="steps">
+        <article class="step"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>Explora</h3><p>Busca la materia que necesitas y revisa perfiles, precios y modalidades.</p></article>
+        <article class="step"><span class="step-number">02</span><div class="step-icon">↗</div><h3>Conecta</h3><p>Contacta al docente para conversar sobre tus objetivos y horarios.</p></article>
+        <article class="step"><span class="step-number">03</span><div class="step-icon">✦</div><h3>Aprende</h3><p>Acuerda tu clase directamente y empieza a avanzar a tu propio ritmo.</p></article>
+      </div>
+    </section>
+
+    <section class="teacher-cta" id="unete">
+      <div><span class="section-kicker light-kicker">¿COMPARTES LO QUE SABES?</span><h2>Tu conocimiento<br>puede cambiar una historia.</h2><p>Únete a la comunidad y ofrece clases con tus propios horarios y tarifas.</p></div>
+      <a class="btn btn-cream" href="mailto:contacto@aulacerca.com?subject=Quiero%20ofrecer%20mis%20clases">Quiero enseñar <span>↗</span></a>
+      <div class="cta-decoration">✳</div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">a.</span><span>Aula<span class="brand-light">Cerca</span></span></a><p>Más oportunidades. Más aprendizaje. Más futuro.</p><span class="copyright">© <span id="year"></span> AulaCerca · Proyecto demostrativo</span></footer>
+
+  <dialog id="contactDialog" class="contact-dialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Cerrar">×</button>
+    <div class="dialog-icon">✉</div><span class="section-kicker">UN PRIMER PASO</span><h2>Conecta con <span id="dialogTeacher"></span></h2>
+    <p>Escribe un mensaje para iniciar la conversación. Se abrirá tu aplicación de correo.</p>
+    <form id="contactForm"><label>Tu nombre<input id="studentName" required placeholder="¿Cómo te llamas?"></label><label>Tu mensaje<textarea id="studentMessage" required rows="4" placeholder="Hola, me interesa recibir clases de..."></textarea></label><button class="btn btn-dark" type="submit">Preparar correo <span>↗</span></button></form>
+    <small class="dialog-note">La coordinación de clases y pagos se realiza directamente con cada docente.</small>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
